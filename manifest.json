@@ -1,0 +1,11 @@
+{
+  "name": "Bago City HRMO - LDII Records Portal",
+  "short_name": "HRMO LDII",
+  "description": "Bago City HRMO Learning and Development Training Records Portal",
+  "start_url": "/bagocity-hrmo-ldii-records/",
+  "scope": "/bagocity-hrmo-ldii-records/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#123b63"
+}
